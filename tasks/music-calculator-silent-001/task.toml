@@ -18,7 +18,7 @@ modality = "silent_video"
 source_platform = "bilibili"
 source_id = "BV17p4y1V7V3"
 source_license = "Bilibili-Academic-Research"
-# Media provenance category; see NOTICE.
+# Media provenance category; see authoring/PROVENANCE.md.
 face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "1440x496"
